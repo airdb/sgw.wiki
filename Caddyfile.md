@@ -1,6 +1,6 @@
 docker-compose.yaml
 
-`version: '3'
+```version: '3'
 
 services: 
     # caddy
@@ -18,11 +18,11 @@ services:
             options:
                 max-size: "1m"
                 max-file: "10"
-`
+```
 
 
 Caddyfile
-`
+```
 http://{$DOMAIN} {
     @options {
         method OPTIONS
@@ -39,4 +39,4 @@ http://{$DOMAIN} {
     }
     respond @options 204
 }
-`
+```
