@@ -10,3 +10,11 @@ https://github.com/openssl/openssl/issues/1689
 
 Why the padding for tls fp is empty sometime?
 https://datatracker.ietf.org/doc/html/rfc7685
+
+
+https://commandlinefanatic.com/cgi-bin/showarticle.cgi?article=art080
+https://www.openssl.org/docs/man1.1.1/man3/SSL_client_version.html
+
+Go Support TLS
+
+https://github.com/golang/go/issues/32936
