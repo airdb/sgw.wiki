@@ -22,3 +22,5 @@ Go Support TLS
 https://github.com/golang/go/issues/32936
 
 https://www.websecurity.digicert.com/content/dam/websitesecurity/digitalassets/desktop/pdfs/whitepaper/Elliptic_Curve_Cryptography_ECC_WP_en_us.pdf
+
+https://resources.sei.cmu.edu/asset_files/Presentation/2019_017_001_539902.pdf
